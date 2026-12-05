@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kisii University student registration demonstration form">
+  <title>Kisii University | Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <div class="brand">
+        <img src="images/kisii-logo.png" alt="Kisii University logo" class="logo">
+        <div class="brand-copy">
+          <p class="eyebrow">STUDENT INFORMATION SYSTEM</p>
+          <h1>KISII UNIVERSITY</h1>
+          <p class="subtitle">Student Registration Form</p>
+          <span class="programme">Bachelor of Information Technology (BIT)</span>
+        </div>
+      </div>
+      <div class="hero-note">
+        <span class="status-dot"></span>
+        <span>Registration portal · Academic year 2026</span>
+      </div>
+    </header>
+
+    <section class="intro">
+      <div>
+        <p class="eyebrow green">WELCOME</p>
+        <h2>Enter your details</h2>
+        <p class="muted">Complete the form below using accurate information.</p>
+      </div>
+      <div class="step-chip"><span>01</span> Student details</div>
+    </section>
+
+    <section class="panel">
+      <form id="registrationForm">
+        <div class="section-heading">
+          <div class="section-icon">01</div>
+          <div><h3>Personal information</h3><p>Basic details about the student</p></div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="regno">Registration number</label>
+            <input id="regno" name="regno" type="text" placeholder="e.g. BIT/001/2026" required>
+          </div>
+          <div class="field">
+            <label for="fullname">Full name</label>
+            <input id="fullname" name="fullname" type="text" placeholder="Enter your full name" required>
+          </div>
+          <div class="field">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" required>
+              <option value="">Select gender</option>
+              <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="dob">Date of birth</label>
+            <input id="dob" name="dob" type="date" required>
+          </div>
+          <div class="field">
+            <label for="course">Course / programme</label>
+            <select id="course" name="course" required>
+              <option value="">Select programme</option>
+              <option value="BIT">Bachelor of Information Technology</option>
+              <option value="BSc Computer Science">Bachelor of Science in Computer Science</option>
+              <option value="BSc Mathematics">Bachelor of Science in Mathematics</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="year">Year of study</label>
+            <select id="year" name="year" required>
+              <option value="">Select year</option>
+              <option>Year One</option><option>Year Two</option>
+              <option>Year Three</option><option>Year Four</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="section-heading second">
+          <div class="section-icon">02</div>
+          <div><h3>Contact information</h3><p>How the university can reach you</p></div>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="phone">Telephone number</label>
+            <input id="phone" name="phone" type="tel" placeholder="e.g. 0712345678" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          </div>
+          <div class="field full">
+            <label for="county">County of residence</label>
+            <input id="county" name="county" type="text" placeholder="Enter your county" required>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <p class="form-hint">Please review your information before submitting.</p>
+          <div class="button-row">
+            <button type="reset" class="btn btn-light">Clear form</button>
+            <button type="submit" class="btn btn-primary">Submit details <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="records">
+      <div class="records-heading">
+        <div><p class="eyebrow green">SAMPLE DATA</p><h2>Registration records</h2></div>
+        <span class="sample-label">Illustrative examples</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Registration number</th><th>Full name</th><th>Gender</th><th>Programme</th><th>Year</th><th>Telephone</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>BIT/IN17/04886/26</td><td>GENERAL NYAORO</td><td>Male</td><td>BIT</td><td>1</td><td>0712345678</td></tr>
+            <tr><td>2</td><td>BIT/IN17/04885/26</td><td>BENJAMIN OMBAYE</td><td>Male</td><td>BIT</td><td>1</td><td>0723456789</td></tr>
+            <tr><td>3</td><td>BIT/IN17/04843/26</td><td>JANE MORAA</td><td>Female</td><td>BIT</td><td>1</td><td>0734567890</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">These are demonstration records, not a live university database.</p>
+    </section>
+
+    <footer>
+      <strong>KISII UNIVERSITY</strong>
+      <span>Student Registration Demonstration · Department of Information Technology</span>
+      <span>© 2026 · KUC(S) Student Information System · @General Nyaoro</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
