@@ -3,12 +3,12 @@
 :root {
   --green: #075b3b;
   --green-dark: #06452f;
-  --green-soft: #eaf5ef;
+  --green-soft: #c7c4d4;
   --ink: #172b24;
   --muted: #6b7b74;
-  --line: #e2eae5;
-  --surface: #ffffff;
-  --page: #f3f7f4;
+  --line: #1ed665;
+  --surface: #517c18;
+  --page: #5c1055;
 }
 
 * {
@@ -47,7 +47,7 @@ body {
   top: -155px;
   border: 1px solid rgba(255, 255, 255, .15);
   border-radius: 50%;
-  box-shadow: 0 0 0 28px rgba(255, 255, 255, .035), 0 0 0 58px rgba(255, 255, 255, .025);
+  box-shadow: 0 0 0 28px rgba(73, 7, 196, 0.035), 0 0 0 58px rgba(255, 255, 255, .025);
 }
 
 .brand {
@@ -65,7 +65,7 @@ body {
   flex: 0 0 auto;
   padding: 8px;
   border-radius: 18px;
-  background: rgb(206, 18, 18);
+  background: rgb(8, 35, 185);
 }
 
 .eyebrow {
